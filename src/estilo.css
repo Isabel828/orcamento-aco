@@ -436,3 +436,6 @@ dl.totais .total { font-size: 17px; font-weight: 700; color: var(--texto); borde
 .resumo-principal .rotulo { color: #ffe7cc; }
 .resumo-principal .detalhe { color: #ffd9b0; }
 .menu a.ativo { background: var(--principal); }
+.tabela td.numero, .tabela th.numero { white-space: nowrap; }
+.tabela-rolagem .tabela { min-width: 860px; }
+.tabela-rolagem .tabela td:nth-child(3) { min-width: 180px; }
