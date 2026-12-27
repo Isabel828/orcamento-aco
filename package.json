@@ -1,0 +1,1 @@
+{ "name": "orcamento-aco", "private": true, "type": "module", "scripts": { "test": "node --test testes/aco.test.mjs testes/orcamento.test.mjs" } }
