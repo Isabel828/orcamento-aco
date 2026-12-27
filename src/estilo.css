@@ -407,3 +407,32 @@ dl.totais .total { font-size: 17px; font-weight: 700; color: var(--texto); borde
 .linha-campo { width: 100%; }
 .linha-campo input, .linha-campo select { width: 100%; }
 .itens-orc td.numero, .itens-orc th.numero { white-space: nowrap; }
+
+/* Faixa colorida no topo da área de conteúdo, com os primeiros quadros sobre ela
+   (padrão de painéis administrativos como o Argon Dashboard). */
+:root { --fundo: #eef1f5; }
+.aplicacao { background: linear-gradient(to right, #fff 231px, var(--linha) 231px, var(--linha) 232px, var(--fundo) 232px); }
+.lateral { background: #fff; }
+.area-principal { position: relative; }
+.area-principal::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 290px; z-index: 0;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.07) 1.2px, transparent 0) 0 0 / 24px 24px,
+    linear-gradient(115deg, #1d2835 0%, #2b3a4c 55%, #3a4a5e 100%);
+}
+.area-principal::after { content: ""; position: absolute; top: 287px; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--destaque), transparent 70%); z-index: 0; }
+.barra, main { position: relative; z-index: 1; }
+.barra { background: transparent; border-bottom: 1px solid rgba(255, 255, 255, 0.1); color: #c3cfdb; }
+.cabecalho-secao h1 { color: #fff; }
+.cabecalho-secao .subtitulo, .cabecalho-secao .nota, .cabecalho-secao label.nota { color: #b9c6d4; }
+.cabecalho-secao button:not(.primario), .cabecalho-secao a.botao:not(.primario) { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.25); color: #fff; }
+.cabecalho-secao button:not(.primario):hover { background: rgba(255, 255, 255, 0.18); }
+.cabecalho-secao button.primario, .cabecalho-secao a.botao.primario { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+.cabecalho-secao button.primario:hover, .cabecalho-secao a.botao.primario:hover { background: #c4721f; }
+.cabecalho-secao input, .cabecalho-secao select { border-color: transparent; }
+.cartao, .resumo { border-color: transparent; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 6px 16px rgba(16, 24, 40, 0.06); }
+.resumo-principal { background: linear-gradient(135deg, #e08a35, #b8661c); }
+.resumo-principal strong { color: #fff; }
+.resumo-principal .rotulo { color: #ffe7cc; }
+.resumo-principal .detalhe { color: #ffd9b0; }
+.menu a.ativo { background: var(--principal); }

@@ -221,6 +221,7 @@ O peso teórico vem da área da seção multiplicada pela densidade do aço carb
 | Desconto só no material | É o que a empresa controla; corte e frete são custo |
 | Alçada de desconto | Prática comum em distribuidoras; evita que o desconto vire padrão |
 | Motivo de perda obrigatório | Sem ele, o painel não diz se o problema é preço, frete ou prazo |
+| Faixa colorida no topo com os quadros sobre ela | Padrão visual de painéis administrativos conhecidos (como o Argon Dashboard): tira o aspecto de tela branca e destaca os números principais |
 | Proposta pelo CSS de impressão | Gera PDF em qualquer navegador sem biblioteca extra |
 | Troca de usuário sem senha na demonstração | O foco deste projeto é o cálculo e a venda; o login com senha e perfis está no projeto [Gestão do Consultório](https://github.com/Isabel828/gestao-consultorio) |
 | Dados de demonstração reprodutíveis | Mesma semente, mesmos números, para testes e prints |
