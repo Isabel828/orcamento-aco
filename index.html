@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orçamento de Aço</title>
+<meta name="description" content="Sistema de orçamentos para distribuidora de aço: peso teórico, preço por quilo, frete, desconto com aprovação e proposta pelo WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%225%22 fill=%22%23263445%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-family=%22Arial%22 font-size=%2213%22 font-weight=%22700%22 fill=%22%23f0a04b%22 text-anchor=%22middle%22%3EAM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="src/estilo.css">
+</head>
+<body>
+
+<div id="aplicacao" class="aplicacao">
+  <aside class="lateral">
+    <div class="marca"><span class="marca-sinal">AM</span><div><strong>Aço Modelo</strong><span>Orçamentos e vendas</span></div></div>
+    <nav id="menu" class="menu"></nav>
+    <div class="usuario">
+      <label class="troca-usuario"><span class="usuario-papel">Usando como</span>
+        <select id="usuario-atual"></select></label>
+      <div class="usuario-acoes"><button type="button" id="botao-dados" class="discreto">Backup</button></div>
+    </div>
+  </aside>
+  <div class="area-principal">
+    <header class="barra"><span id="data-hoje"></span></header>
+    <main id="conteudo"></main>
+  </div>
+</div>
+
+<section id="proposta" class="proposta" aria-hidden="true"></section>
+
+<dialog id="janela">
+  <form method="dialog" id="form-janela">
+    <div class="janela-topo"><h2 id="janela-titulo"></h2><button type="button" class="fechar" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button></div>
+    <div id="janela-corpo"></div>
+    <p class="erro" id="janela-erro"></p>
+    <div class="janela-acoes" id="janela-acoes"></div>
+  </form>
+</dialog>
+
+<div id="aviso" class="aviso-flutuante" hidden></div>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
